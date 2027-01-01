@@ -23,7 +23,7 @@ jobs:
       - uses: arduino/setup-arduino-cli@b3cda96fddef6af6c56b4c5efb5c47e2357935db # v2.1.0
         with:
           # renovate: datasource=github-releases depName=arduino/arduino-cli versioning=semver
-          version: 1.6.0
+          version: 1.6.1
       - name: Compile firmware, diagnostics, and examples
         shell: bash
         run: |
